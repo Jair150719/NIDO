@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Nido",
+    "slug": "nido",
+    "icon": "./assets/icon.png",
+    "scheme": "nido",
+    "version": "0.4.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "app.nido.pareja",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "app.nido.pareja"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Graba una nota de voz para tu pareja."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Elige las fotos que quieras guardar en Nido.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
